@@ -1,0 +1,18 @@
+{
+  "dependencies": {
+    "express": "^4.21.2",
+    "nodemon": "^3.1.9"
+  },
+  "name": "4a4",
+  "version": "1.0.0",
+  "main": "index.js",
+  "devDependencies": {},
+  "scripts": {
+  "dev": "next dev",
+  "build": "next build",
+  "start": "npm run build && next start"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
